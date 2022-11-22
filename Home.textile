@@ -1,2 +1,5 @@
+
+![sequeneDiagramSearchPlayer](https://user-images.githubusercontent.com/83410811/203363424-524e1f87-d393-4939-9703-b62cfdcade27.png)
+![sequenceDiagramCommentsInUserProfile](https://user-images.githubusercontent.com/83410811/203363429-5128eeda-70fb-4307-84c7-edf109d6e6b3.png)
 Welcome to the TNTPSP-TEAM-25 wik
 ![useCaseDiagram](https://user-images.githubusercontent.com/83410811/203348596-966d886b-12b4-4c99-9a99-c186b6695692.png)
