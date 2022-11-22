@@ -1,4 +1,6 @@
 
+![dogru olan](https://user-images.githubusercontent.com/114778196/203366863-12341e87-bc8a-42af-9c32-1962e40a267c.png)
+
 ![sequeneDiagramSearchPlayer](https://user-images.githubusercontent.com/83410811/203363424-524e1f87-d393-4939-9703-b62cfdcade27.png)
 ![sequenceDiagramCommentsInUserProfile](https://user-images.githubusercontent.com/83410811/203363429-5128eeda-70fb-4307-84c7-edf109d6e6b3.png)
 Welcome to the TNTPSP-TEAM-25 wik
