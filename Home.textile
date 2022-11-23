@@ -7,3 +7,7 @@
 ![sequenceDiagramCommentsInUserProfile](https://user-images.githubusercontent.com/83410811/203363429-5128eeda-70fb-4307-84c7-edf109d6e6b3.png)
 Welcome to the TNTPSP-TEAM-25 wik
 ![useCaseDiagram](https://user-images.githubusercontent.com/83410811/203348596-966d886b-12b4-4c99-9a99-c186b6695692.png)
+
+[sequeneDiagramAddComment] https://github.com/SU-CS308-22FA/TNTPSP-TEAM-25/blob/master/AddCommentDiagram.png?raw=true
+
+[SequenceDiagramDeleteComment] https://github.com/SU-CS308-22FA/TNTPSP-TEAM-25/blob/master/DeleteCommentDiagram.png?raw=true
