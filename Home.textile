@@ -13,3 +13,5 @@ Welcome to the TNTPSP-TEAM-25 wik
 [SequenceDiagramDeleteComment] https://github.com/SU-CS308-22FA/TNTPSP-TEAM-25/blob/master/DeleteCommentDiagram.png?raw=true
 
 ![CookieSessionData]https://user-images.githubusercontent.com/96721076/203538917-be8fc6da-f854-4bee-97d1-581cac4e1d1d.png
+
+![usercommentsviewdrawio]https://raw.githubusercontent.com/SU-CS308-22FA/TNTPSP-TEAM-25/master/usercommentsviewdrawio.drawio.png
