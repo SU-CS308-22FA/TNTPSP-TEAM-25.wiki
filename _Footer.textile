@@ -1,0 +1,2 @@
+![DeleteCommentDiagram](https://user-images.githubusercontent.com/115658420/203826820-b547f785-bcbb-4b90-9248-da937840afe9.png)
+![AddCommentDiagram](https://user-images.githubusercontent.com/115658420/203826824-bd91b8fb-3829-4ab6-b85d-ff8671899949.png)
